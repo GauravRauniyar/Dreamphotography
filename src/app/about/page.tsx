@@ -21,7 +21,7 @@ export default function About() {
                     <div className="relative w-1/2 h-[80%] mt-[20%] border border-brand-accent/20 p-2">
                         <div className="relative w-full h-full overflow-hidden">
                             <Image
-                                src="/sonuabout.jpg"
+                                src="/about1.jpg"
                                 alt="Emotional Wedding Portrait"
                                 fill
                                 className="object-cover cursor-pointer hover:scale-105 transition-transform duration-700"
